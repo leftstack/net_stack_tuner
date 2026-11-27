@@ -1,6 +1,6 @@
 <div align="center">
 
-  ![screenshot](https://github.com/leftstack/net_stack_tuner/blob/main/nst.png)
+  ![screenshot](https://github.com/leftstack/net_stack_tuner/blob/main/nst.svg)
   # NetStack Tuner
 
 </div>
